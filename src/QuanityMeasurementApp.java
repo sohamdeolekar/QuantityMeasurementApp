@@ -41,6 +41,8 @@ public class QuanityMeasurementApp {
             System.out.println("Heights are not equal");
         }
         sc.close();
+
+        System.out.println("Closing");
         }
 
 
