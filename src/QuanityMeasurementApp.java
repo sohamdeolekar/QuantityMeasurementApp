@@ -42,7 +42,7 @@ public class QuanityMeasurementApp {
         }
         sc.close();
 
-        System.out.println("Closing");
+        System.out.println("Closingg");
         }
 
 
