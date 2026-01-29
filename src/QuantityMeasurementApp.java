@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class QuanityMeasurementApp {
+public class QuantityMeasurementApp {
 
     class Feet {
         private Float value;
@@ -22,12 +22,13 @@ public class QuanityMeasurementApp {
             Feet feet = (Feet) obj;
             return value.equals(feet.value);
         }
+
     }
 
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-        QuanityMeasurementApp height= new QuanityMeasurementApp();
+        QuantityMeasurementApp height= new QuantityMeasurementApp();
         System.out.println("Enter first height in feet");
         Feet f1 = height.new Feet(sc.nextFloat());
 
@@ -41,8 +42,8 @@ public class QuanityMeasurementApp {
             System.out.println("Heights are not equal");
         }
         sc.close();
+        System.out.println("hello");
 
-        System.out.println("Closingg");
         }
 
 
